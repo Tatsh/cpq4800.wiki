@@ -1,5 +1,3 @@
-# Contents of BOOTSECT.BIN
-
 The Compaq Presario 4800 Quick Restore boot image (`BOOTSECT.BIN`) is a bootable DOS filesystem (FAT12) containing the recovery environment. When booted, it runs `AUTOEXEC.BAT`, which invokes `TOOLS\CPQR.BAT` to perform Compaq machine verification and then start the QuickRestore application (`QR.EXE`).
 
 The listing and dates below are from `7z -l BOOTSECT.BIN`. Paths are relative to the root of the image.
