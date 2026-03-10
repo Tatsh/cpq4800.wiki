@@ -651,7 +651,7 @@ recorded to `DASHLOG.TXT`, but on this CD the serial mask is all wildcards, so
 any properly formatted value is accepted.
 
 With the six-patch bypass described above, the user still goes through
-language selection and is presented with the serial number entry screen.
+language selection and is presented with the serial number entry screen. However if ENTER is pressed the serial number screen gets skipped likely due to timing issues on modern computers.
 Typing a single digit on the **numeric keypad** immediately advances to the
 Software Selection screen (top-row number keys are not accepted; in a VM
 without a physical numpad, use the guest's on-screen keyboard). All
