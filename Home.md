@@ -1,13 +1,13 @@
 Welcome to the cpq4800 wiki.
 
-# Documentation
+## Documentation
 
 - [[BOOTSECT.BIN contents|BOOTSECT.BIN-contents]]
 - [[Computer identification checks|Computer-identification-checks]]
 - [[Serial number validation|Serial-number-validation]]
 - [[ZIP password decoding|ZIP-password-decoding]]
 
-# Key Findings
+## Key Findings
 
 - The ZIP password for the recovery archives is **`SMDCONSUMER`**, encoded in
   `.SCP` script files using a three-step scheme: length prefix in the low 5
@@ -19,7 +19,7 @@ Welcome to the cpq4800 wiki.
   (`QR.EXE`, `CPQZ.EXE`) or DIET (`UIABOMWR.EXE`) and must be unpacked
   before patching.
 
-# ISO Details
+## ISO Details
 
 | Field            | Value                                                         |
 | ---------------- | ------------------------------------------------------------- |
