@@ -2,7 +2,7 @@ The Compaq Presario 4800 Quick Restore boot image (`BOOTSECT.BIN`) is a bootable
 
 The listing and dates below are from `7z -l BOOTSECT.BIN`. Paths are relative to the root of the image.
 
-## File listing
+# File listing
 
 | Filename | Date | Description |
 |----------|------|-------------|
